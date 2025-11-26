@@ -1,0 +1,56 @@
+/user-info/{id}:
+    get:
+        tags:
+            - Auth
+        summary: Get User Information
+        description: Get user information based on the provided user ID and access token.
+        security:
+            - bearerAuth: []
+        parameters:
+            - in: path
+              name: id
+              required: true
+              description: The user ID for which information is to be retrieved.
+              schema:
+                  type: integer
+        responses:
+            '200':
+                description: Successful response with user information
+                content:
+                    application/json:
+                        schema:
+                            type: object
+                            properties:
+                                status:
+                                    type: string
+                                    enum: [success]
+                                data:
+                                    type: object
+                                    # Define the structure of the response data object for successful user information retrieval
+            '401':
+                description: Access Denied
+                content:
+                    application/json:
+                        schema:
+                            type: object
+                            properties:
+                                status:
+                                    type: string
+                                    enum: [error]
+                                message:
+                                    type: string
+                                    description: Access denied, token not provided
+            '500':
+                description: Internal Server Error
+                content:
+                    application/json:
+                        schema:
+                            type: object
+                            properties:
+                                status:
+                                    type: string
+                                    enum: [error]
+                                code:
+                                    type: integer
+                                message:
+                                    type: string

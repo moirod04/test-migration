@@ -1,0 +1,7 @@
+{
+	"name": "openapi",
+	"platforms": "node",
+	"ts": {
+		"files": ["*"]
+	}
+}

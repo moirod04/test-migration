@@ -1,0 +1,46 @@
+/validateResetToken:
+    post:
+        tags:
+            - Auth
+        summary: Validate Reset Token
+        description: Validates a reset token provided by the user.
+        requestBody:
+            required: true
+            content:
+                application/json:
+                    schema:
+                        type: object
+                        properties:
+                            token:
+                                type: string
+                                description: The reset token to be validated
+                        required:
+                            - token
+        responses:
+            '200':
+                description: Successfully validated the reset token
+                content:
+                    application/json:
+                        schema:
+                            type: object
+                            properties:
+                                status:
+                                    type: string
+                                    enum: [success]
+                                data:
+                                    type: object
+                                    # Define the structure of the response data object for successful token validation
+            '500':
+                description: Internal Server Error
+                content:
+                    application/json:
+                        schema:
+                            type: object
+                            properties:
+                                status:
+                                    type: string
+                                    enum: [error]
+                                code:
+                                    type: integer
+                                message:
+                                    type: string

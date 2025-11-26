@@ -1,0 +1,8 @@
+{
+	"name": "users-hierarchy-manager",
+	"ts": {
+		"path": "./",
+		"files": ["*"]
+	},
+	"platforms": "node"
+}

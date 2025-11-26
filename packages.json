@@ -1,0 +1,9 @@
+[
+	"/files-server/package.json",
+	"/security-api/package.json",
+	"/server/package.json",
+	"/workflow/package.json",
+	"../../public/jview/library/package.json",
+	"../../public/helpers/library/package.json",
+	"../../public/wise-form/src/package.json"
+]

@@ -1,0 +1,8 @@
+{
+	"name": "users-roles-manager",
+	"ts": {
+		"path": "./",
+		"files": ["*"]
+	},
+	"platforms": "node"
+}
